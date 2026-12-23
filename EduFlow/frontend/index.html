@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EduFlow</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="auth" hidden>
+ <div class="hero"><h1>EduFlow</h1><p>Your courses, exams, assignments and study plans in one place.</p></div>
+ <div class="box"><div class="panel">
+  <div class="tabs"><button id="tabLogin">Log in</button><button id="tabReg" class="ghost">Create account</button></div>
+  <form id="loginForm" novalidate>
+   <label>Email<input id="liEmail" type="email" autocomplete="username"></label>
+   <label>Password<input id="liPass" type="password" autocomplete="current-password"></label>
+   <div class="err" id="liErr" role="alert"></div>
+   <button class="full">Log in</button>
+  </form>
+  <form id="regForm" novalidate hidden>
+   <label>First name<input id="rgFirst" autocomplete="given-name"></label>
+   <label>Last name<input id="rgLast" autocomplete="family-name"></label>
+   <label>Email<input id="rgEmail" type="email" autocomplete="email"></label>
+   <label>Password (at least 6 characters)<input id="rgPass" type="password" autocomplete="new-password"></label>
+   <div class="err" id="rgErr" role="alert"></div>
+   <button class="full">Create account</button>
+  </form>
+  <p style="margin:16px 0 8px" class="muted">Want to look around first?</p>
+  <button id="demo" class="ghost full" type="button">Open demo with sample data</button>
+  <p style="margin-top:16px" class="muted">Data is stored in the local EduFlow database.</p>
+ </div></div>
+</div>
+
+<div id="app" hidden>
+ <nav id="nav"></nav>
+ <main id="main"></main>
+</div>
+<div id="toast" role="status" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
